@@ -1,0 +1,11 @@
+{
+    "KPlugin": {
+        "Authors": [{"Email": "telesca.marco95@gmail.com", "Name": "mspass5"}],
+        "Description": "A macOS-style dock for KDE Plasma",
+        "Id": "org.kde.latte-revival",
+        "License": "GPL-2.0+",
+        "Name": "Latte Revival",
+        "Version": "0.1"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
